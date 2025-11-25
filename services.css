@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at bottom, #1f2426, #000000);
+    color: #fff;
+    min-height: 100vh;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(5, 7, 8, 0.75);
+    backdrop-filter: blur(6px);
+    z-index: 999;
+}
+.logo img {
+    height: 80px;
+    width: auto;
+}
+.navbar .logo {
+    color: #7cf03d;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 26px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li .active {
+    color: #7cf03d;
+}
+
+
+.services-section {
+    padding: 120px 8%;
+    text-align: center;
+}
+
+.services-section h2 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #7cf03d;
+}
+
+/* Service Cards Layout */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+
+.service-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 30px 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: #7cf03d;
+    box-shadow: 0 0 12px #7cf03d;
+}
+
+/* Icon Styling */
+.service-icon {
+    font-size: 38px;
+    color: #7cf03d;
+    margin-bottom: 16px;
+}
+
+/* Title */
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Paragraph */
+.service-card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+.footer_sec {
+    width: 100%;
+    text-align: center;
+    padding: 18px 0;
+    background: rgba(5, 7, 8, 0.65);
+    margin-top: 60px;
+}
+
+.footer_sec .social_links a {
+    color: #7cf03d;
+    padding: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer_sec .social_links a:hover {
+    color: #fff;
+}
+
+
+@media (max-width: 768px) {
+    .services-section {
+        padding: 140px 5%;
+    }
+
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .navbar ul {
+        gap: 14px;
+        font-size: 14px;
+    }
+}

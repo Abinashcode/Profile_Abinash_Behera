@@ -1,0 +1,80 @@
+/* General Section Styling */
+
+body{
+    background-color: rgba(0, 0, 0, 0.877);
+    color: rgb(225, 255, 0);
+}
+.about-section {
+    width: 100%;
+    padding: 60px 20px;
+    /* background: #f3f3f3; */
+    font-family: "Segoe UI", sans-serif;
+    
+}
+
+/* Container */
+.about-section .container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Headings */
+.about-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4866fad8;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-section h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 30px;
+    color: #2969e7;
+}
+
+/* Paragraphs */
+.about-section p {
+    margin: 12px 0;
+    line-height: 1.6;
+    color: #333;
+    font-size: 16px;
+}
+
+/* List Styling */
+.about-section ul {
+    margin: 15px 0 20px 20px;
+}
+
+.about-section ul li {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+/* Hover effect for headings */
+.about-section h2:hover,
+.about-section h3:hover {
+    color: #004de6;
+    transition: 0.3s;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .about-section {
+        padding: 40px 15px;
+    }
+
+    .about-section h2 {
+        font-size: 26px;
+    }
+
+    .about-section h3 {
+        font-size: 20px;
+    }
+
+    .about-section p,
+    .about-section ul li {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,233 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at bottom, #1f2426, #000000);
+    color: #fff;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Nav bar Styling */ 
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(9, 13, 14, 0.75);
+    backdrop-filter: blur(6px);
+    z-index: 999;
+}
+.logo img {
+    height: 80px;
+    width: auto;
+}
+
+
+.navbar .logo {
+    color: #7cf03d;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 26px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li .active {
+    color: #7cf03d;
+}
+
+/* -----HOME SECTION---- */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 8%;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.home-info {
+    margin-top: 20px;
+    max-width: 550px;
+}
+
+.home-info h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.home-info h2 {
+    margin-top: -5px;
+    color: #7cf03d;
+    font-size: 26px;
+}
+
+.home-info p {
+    margin-top: 12px;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+
+#typing {
+    color: #7cf03d;
+    border-right: 2px solid #7cf03d;
+    padding-right: 5px;
+    font-weight: 600;
+    animation: blink 0.6s infinite;
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+
+/* Cursor Blink Animation */
+
+
+
+@keyframes cursorBlink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+
+/* Download Button */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 32px;
+    background: #7cf03d;
+    color: black;
+    font-weight: 600;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #7cf03d;
+}
+
+.btn:hover {
+    background: transparent;
+    border: 1.5px solid #7cf03d;
+    color: #7cf03d;
+}
+
+/* ---SOCIAL ICONS--- */
+.social a {
+    display: inline-flex;
+    margin: 10px 6px;
+    border: 2px solid #7cf03d;
+    border-radius: 50%;
+    padding: 9px;
+    color: #7cf03d;
+    font-size: 16px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.social a:hover {
+    background: #7cf03d;
+    color: black;
+}
+
+/* -PROFILE IMAGE-- */
+.home-img .img-box {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border-radius: 60%;
+    overflow: hidden;
+}
+
+.home-img .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Outer Animated Ring */
+.home-img .img-box::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 60%;
+    border: 10px solid transparent;
+    border-top: 6px solid #59ff00;
+    border-bottom: 6px solid #59ff00;
+    animation: spin 2.3s linear infinite;
+}
+
+/* Animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* --FOOTER-- */
+.footer_sec {
+    width: 100%;
+    text-align: center;
+    padding: 18px 0;
+    background: rgba(5, 7, 8, 0.65);
+    position: relative;
+    margin-top: 60px;
+}
+
+.footer_sec .social_links a {
+    color: #7cf03d;
+    padding: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer_sec .social_links a:hover {
+    color: white;
+}
+
+/* ----RESPONSIVE---- */
+@media (max-width: 768px) {
+    
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 140px 5%;
+    }
+
+    .home-img {
+        margin-top: 30px;
+    }
+
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .navbar ul {
+        gap: 14px;
+        font-size: 14px;
+    }
+}
